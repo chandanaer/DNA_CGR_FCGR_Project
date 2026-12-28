@@ -1,0 +1,5 @@
+Dataset,Files,Average_Length,Minimum_Length,Maximum_Length,Average_GC,Average_AT
+ecoli_shigella,27,4905896.07,4369232,5521804,50.76,49.24
+fish_mito,25,16618.4,16441,17045,46.05,53.95
+mammal_mito,41,16647.34,16324,17447,40.93,59.07
+yersinia,8,4605552.62,4517345,4723304,47.63,52.37
